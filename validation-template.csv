@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Validation passes for valid data,Normal case: Passed ,Pass,T01_normal.png
+T02,Missing or empty input,Empty input is detected,Input is empty,Pass,T02_empty.png
+T03,Constraint violation,Invalid churn value is detected,Constraints violation detected,Pass,T03_constraint.png
